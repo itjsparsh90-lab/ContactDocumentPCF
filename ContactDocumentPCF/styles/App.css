@@ -1,0 +1,269 @@
+/* Root */
+.mcg-root {
+  font-family: Segoe UI, Arial, sans-serif;
+  padding: 8px;
+}
+
+/* Toolbar like a model-driven subgrid */
+.mcg-subgridBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 10px;
+  border: 1px solid #e1e1e1;
+  border-radius: 2px;
+  background: #fff;
+  margin-bottom: 10px;
+}
+
+.mcg-subgridLeft {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+}
+
+.mcg-check {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  user-select: none;
+}
+
+.mcg-barActions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.mcg-btn2 {
+  border: 1px solid #c8c8c8;
+  background: #ffffff;
+  padding: 6px 14px;
+  border-radius: 2px;
+  cursor: pointer;
+  font-size: 13px;
+  line-height: 1;
+}
+
+.mcg-btn2.primary {
+  background: #106ebe;
+  border-color: #106ebe;
+  color: #fff;
+}
+
+.mcg-btn2:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Cards + table */
+.mcg-card {
+  border: 1px solid #e1e1e1;
+  background: #fff;
+  border-radius: 2px;
+  padding: 8px;
+}
+
+.mcg-loading {
+  padding: 14px;
+}
+
+.mcg-tableWrap {
+  overflow-x: auto;
+}
+
+.mcg-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.mcg-table th,
+.mcg-table td {
+  border-bottom: 1px solid #efefef;
+  padding: 8px 10px;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.mcg-table th {
+  font-weight: 600;
+  background: #fafafa;
+}
+
+.mcg-rowSelected {
+  background: #e8f2fe;
+}
+
+.mcg-empty {
+  text-align: center;
+  padding: 16px;
+  color: #666;
+}
+
+.mcg-cellEllipsis {
+  max-width: 220px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.mcg-footNote {
+  margin-top: 6px;
+  font-size: 12px;
+  color: #666;
+}
+
+/* Upload inline panel (under grid) */
+.mcg-uploadPanel {
+  margin-top: 10px;
+  border: 1px solid #cfcfcf;
+  background: #fff;
+  border-radius: 2px;
+  padding: 10px;
+  position: relative;
+}
+
+.mcg-uploadPanelTop {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.mcg-xBtn {
+  border: none;
+  background: transparent;
+  font-size: 18px;
+  cursor: pointer;
+  padding: 2px 6px;
+  line-height: 1;
+}
+
+.mcg-uploadPanelBody {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin-top: 6px;
+}
+
+.mcg-field {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.mcg-field input,
+.mcg-field select {
+  padding: 6px 8px;
+  border: 1px solid #c8c8c8;
+  border-radius: 2px;
+  font-size: 13px;
+}
+
+.mcg-inline {
+  grid-template-columns: 1fr;
+}
+
+.mcg-uploadLabel {
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.mcg-fileBox {
+  border: 1px solid #c8c8c8;
+  padding: 12px;
+  border-radius: 2px;
+  min-height: 92px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.mcg-fileBoxText {
+  color: #444;
+  margin-bottom: 10px;
+}
+
+.mcg-attach {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  cursor: pointer;
+  color: #106ebe;
+  font-size: 13px;
+}
+
+.mcg-uploadPanelFooter {
+  display: flex;
+  justify-content: center;
+  margin-top: 8px;
+}
+
+.mcg-btnOk {
+  border: 1px solid #106ebe;
+  background: #106ebe;
+  color: white;
+  padding: 6px 32px;
+  border-radius: 2px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.mcg-btnOk:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Update modal */
+.mcg-modalOverlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+.mcg-miniModal {
+  width: 640px;
+  max-width: calc(100vw - 40px);
+  background: #fff;
+  border: 1px solid #cfcfcf;
+  border-radius: 2px;
+  padding: 12px 16px;
+}
+
+.mcg-miniBody {
+  padding: 6px 4px 12px;
+}
+
+.mcg-miniRow {
+  display: grid;
+  grid-template-columns: 160px 1fr;
+  gap: 10px;
+  align-items: center;
+  margin: 12px 0;
+}
+
+.mcg-miniLabel {
+  font-weight: 600;
+}
+
+.mcg-miniValue input,
+.mcg-miniValue select {
+  width: 100%;
+  padding: 6px 8px;
+  border: 1px solid #c8c8c8;
+  border-radius: 2px;
+  font-size: 13px;
+}
+
+.mcg-miniFooter {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  padding-top: 6px;
+}
